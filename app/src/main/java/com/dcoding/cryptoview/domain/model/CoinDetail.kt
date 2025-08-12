@@ -4,7 +4,7 @@ package com.dcoding.cryptoview.domain.model
 data class CoinDetail(
     val name: String = "",
     val description: String = "",
-    val rank: String = "",
+    val rank: Int = 0,
     val symbol: String = "",
     val isActive: Boolean = false,
     val tags: List<Tag> = emptyList(),

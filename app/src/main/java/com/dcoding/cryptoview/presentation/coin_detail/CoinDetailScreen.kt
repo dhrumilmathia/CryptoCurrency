@@ -34,6 +34,7 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import com.dcoding.cryptoview.presentation.coin_detail.components.CoinTag
 import com.dcoding.cryptoview.presentation.coin_detail.components.TeamListItem
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun CoinDetailScreen(
     viewModel: CoinDetailViewModel = hiltViewModel(),
